@@ -1,0 +1,84 @@
+package Ejercicio2;
+
+import javax.swing.JFrame;
+import java.awt.GridLayout;
+import javax.swing.JButton;
+import java.awt.event.ActionListener;
+import java.awt.event.ActionEvent;
+import javax.swing.JLabel;
+import javax.swing.JPanel;
+
+public class VCalculadora extends JFrame {
+	public VCalculadora() {
+		getContentPane().setLayout(null);
+		
+		JPanel pPantalla = new JPanel();
+		pPantalla.setBounds(0, 0, 396, 78);
+		getContentPane().add(pPantalla);
+		
+		JPanel pNumeros = new JPanel();
+		pNumeros.setBounds(0, 79, 396, 283);
+		getContentPane().add(pNumeros);
+		pNumeros.setLayout(new GridLayout(5, 4, 0, 0));
+		
+		JButton btnNewButton_1 = new JButton("New button");
+		pNumeros.add(btnNewButton_1);
+		
+		JButton btnNewButton_2 = new JButton("New button");
+		pNumeros.add(btnNewButton_2);
+		
+		JButton btnNewButton_3 = new JButton("New button");
+		pNumeros.add(btnNewButton_3);
+		
+		JButton btnNewButton_4 = new JButton("New button");
+		pNumeros.add(btnNewButton_4);
+		
+		JButton btnNewButton_6 = new JButton("New button");
+		pNumeros.add(btnNewButton_6);
+		
+		JButton btnNewButton_5 = new JButton("New button");
+		pNumeros.add(btnNewButton_5);
+		
+		JButton btnNewButton_7 = new JButton("New button");
+		pNumeros.add(btnNewButton_7);
+		
+		JButton btnNewButton_8 = new JButton("New button");
+		pNumeros.add(btnNewButton_8);
+		
+		JButton btnNewButton_9 = new JButton("New button");
+		pNumeros.add(btnNewButton_9);
+		
+		JButton btnNewButton_10 = new JButton("New button");
+		pNumeros.add(btnNewButton_10);
+		
+		JButton btnNewButton_11 = new JButton("New button");
+		pNumeros.add(btnNewButton_11);
+		
+		JButton btnNewButton_12 = new JButton("New button");
+		pNumeros.add(btnNewButton_12);
+		
+		JButton btnNewButton_13 = new JButton("New button");
+		pNumeros.add(btnNewButton_13);
+		
+		JButton btnNewButton_14 = new JButton("New button");
+		pNumeros.add(btnNewButton_14);
+		
+		JButton btnNewButton_15 = new JButton("New button");
+		pNumeros.add(btnNewButton_15);
+		
+		JButton btnNewButton_16 = new JButton("New button");
+		pNumeros.add(btnNewButton_16);
+		
+		JButton btnNewButton_17 = new JButton("New button");
+		pNumeros.add(btnNewButton_17);
+		
+		JButton btnNewButton_18 = new JButton("New button");
+		pNumeros.add(btnNewButton_18);
+		
+		JButton btnNewButton_19 = new JButton("New button");
+		pNumeros.add(btnNewButton_19);
+		
+		JButton btnNewButton = new JButton("New button");
+		pNumeros.add(btnNewButton);
+	}
+}

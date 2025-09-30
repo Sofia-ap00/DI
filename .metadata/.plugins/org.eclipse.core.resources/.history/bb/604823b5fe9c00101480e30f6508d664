@@ -1,0 +1,24 @@
+package Ejercicio2;
+
+import javax.swing.JFrame;
+import java.awt.GridLayout;
+import javax.swing.JButton;
+import java.awt.event.ActionListener;
+import java.awt.event.ActionEvent;
+import javax.swing.JLabel;
+import javax.swing.JPanel;
+
+public class VCalculadora extends JFrame {
+	public VCalculadora() {
+		getContentPane().setLayout(null);
+		
+		JPanel pPantalla = new JPanel();
+		pPantalla.setBounds(0, 0, 396, 78);
+		getContentPane().add(pPantalla);
+		
+		JPanel pNumeros = new JPanel();
+		pNumeros.setBounds(0, 79, 396, 283);
+		getContentPane().add(pNumeros);
+		pNumeros.setLayout(new GridLayout(5, 4, 0, 0));
+	}
+}

@@ -1,0 +1,9 @@
+package Ejercicio1;
+
+import javax.swing.JFrame;
+
+public class VRealizarCompra extends JFrame {
+	public VRealizarCompra() {
+	}
+
+}

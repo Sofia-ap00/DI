@@ -1,0 +1,14 @@
+package Ejercicio2;
+
+import javax.swing.JFrame;
+import java.awt.GridLayout;
+import javax.swing.JButton;
+import java.awt.event.ActionListener;
+import java.awt.event.ActionEvent;
+
+public class VCalculadora extends JFrame {
+	public VCalculadora() {
+		getContentPane().setLayout(new GridLayout(6, 4, 0, 0));
+	}
+
+}

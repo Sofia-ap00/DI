@@ -1,0 +1,128 @@
+package Ejercicio2;
+
+import javax.swing.JFrame;
+
+import java.awt.Dimension;
+import java.awt.GridLayout;
+import java.awt.Toolkit;
+
+import javax.swing.JButton;
+import java.awt.event.ActionListener;
+import java.awt.event.ActionEvent;
+import javax.swing.JLabel;
+import javax.swing.JPanel;
+
+public class VCalculadora extends JFrame {
+	private JPanel pPantalla;
+	private JPanel pNumeros;
+	private JButton btnNewButton_1;
+	private JButton btnNewButton_2;
+	private JButton btnNewButton_3;
+	private JButton btnNewButton_4;
+	private JButton btnNewButton_6;
+	private JButton btnNewButton_5;
+	private JButton btnNewButton_7;
+	private JButton btnNewButton_8;
+	private JButton btnNewButton_9;
+	private JButton btnNewButton_10;
+	private JButton btnNewButton_11;
+	private JButton btnNewButton_12;
+	private JButton btnNewButton_13;
+	private JButton btnNewButton_14;
+	private JButton btnNewButton_15;
+	private JButton btnNewButton_16;
+	private JButton btnNewButton_17;
+	private JButton btnNewButton_18;
+	private JButton btnNewButton_19;
+	private JButton btnNewButton;
+
+	public VCalculadora() {
+		super("CALCULADORA");
+
+		configurarFrame();
+
+		compCalculadora();
+	}
+
+	private void configurarFrame() {
+		getContentPane().setLayout(null);
+		setSize(100, 300);
+		
+		// CÓDIGO PARA CENTRAR LA VENTANA
+		// Se obtienen las dimensiones en pixels de la pantalla.       
+		Dimension pantalla = Toolkit.getDefaultToolkit().getScreenSize();               
+		// Una cuenta para situar la ventana en el centro de la pantalla.       
+		setLocation((pantalla.width - this.getSize().width) / 2,  (pantalla.height - this.getSize().height) / 2);
+	}
+
+	private void compCalculadora() {
+		pPantalla = new JPanel();
+		pPantalla.setBounds(0, 0, 396, 78);
+		getContentPane().add(pPantalla);
+
+		pNumeros = new JPanel();
+		pNumeros.setBounds(0, 79, 396, 283);
+		getContentPane().add(pNumeros);
+		pNumeros.setLayout(new GridLayout(5, 4, 0, 0));
+
+		btnNewButton_1 = new JButton("New button");
+		pNumeros.add(btnNewButton_1);
+
+		btnNewButton_2 = new JButton("New button");
+		pNumeros.add(btnNewButton_2);
+
+		btnNewButton_3 = new JButton("New button");
+		pNumeros.add(btnNewButton_3);
+
+		btnNewButton_4 = new JButton("New button");
+		pNumeros.add(btnNewButton_4);
+
+		btnNewButton_6 = new JButton("New button");
+		pNumeros.add(btnNewButton_6);
+
+		btnNewButton_5 = new JButton("New button");
+		pNumeros.add(btnNewButton_5);
+
+		btnNewButton_7 = new JButton("New button");
+		pNumeros.add(btnNewButton_7);
+
+		btnNewButton_8 = new JButton("New button");
+		pNumeros.add(btnNewButton_8);
+
+		btnNewButton_9 = new JButton("New button");
+		pNumeros.add(btnNewButton_9);
+
+		btnNewButton_10 = new JButton("New button");
+		pNumeros.add(btnNewButton_10);
+
+		btnNewButton_11 = new JButton("New button");
+		pNumeros.add(btnNewButton_11);
+
+		btnNewButton_12 = new JButton("New button");
+		pNumeros.add(btnNewButton_12);
+
+		btnNewButton_13 = new JButton("New button");
+		pNumeros.add(btnNewButton_13);
+
+		btnNewButton_14 = new JButton("New button");
+		pNumeros.add(btnNewButton_14);
+
+		btnNewButton_15 = new JButton("New button");
+		pNumeros.add(btnNewButton_15);
+
+		btnNewButton_16 = new JButton("New button");
+		pNumeros.add(btnNewButton_16);
+
+		btnNewButton_17 = new JButton("New button");
+		pNumeros.add(btnNewButton_17);
+
+		btnNewButton_18 = new JButton("New button");
+		pNumeros.add(btnNewButton_18);
+
+		btnNewButton_19 = new JButton("New button");
+		pNumeros.add(btnNewButton_19);
+
+		btnNewButton = new JButton("New button");
+		pNumeros.add(btnNewButton);
+	}
+}

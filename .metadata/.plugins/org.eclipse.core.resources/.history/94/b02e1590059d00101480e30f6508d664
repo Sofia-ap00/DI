@@ -1,0 +1,36 @@
+package Ejercicio4;
+
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import javax.swing.JButton;
+import javax.swing.JTextField;
+
+public class VPDtos extends JFrame {
+	private JTextField textField;
+	private JTextField textField_1;
+	public VPDtos() {
+		getContentPane().setLayout(null);
+		
+		JLabel lblNombre = new JLabel("Nombre:");
+		lblNombre.setBounds(25, 48, 46, 14);
+		getContentPane().add(lblNombre);
+		
+		JLabel lblApellidos = new JLabel("Apellidos");
+		lblApellidos.setBounds(25, 101, 46, 14);
+		getContentPane().add(lblApellidos);
+		
+		JButton btnNewButton = new JButton("New button");
+		btnNewButton.setBounds(307, 192, 89, 23);
+		getContentPane().add(btnNewButton);
+		
+		textField = new JTextField();
+		textField.setBounds(194, 45, 86, 20);
+		getContentPane().add(textField);
+		textField.setColumns(10);
+		
+		textField_1 = new JTextField();
+		textField_1.setBounds(194, 98, 86, 20);
+		getContentPane().add(textField_1);
+		textField_1.setColumns(10);
+	}
+}

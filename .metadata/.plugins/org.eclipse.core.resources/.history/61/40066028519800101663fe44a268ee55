@@ -1,0 +1,33 @@
+package Ejercicio1;
+
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
+
+import javax.swing.JButton;
+
+public class ControladorPago implements ActionListener {
+	
+	private ConfirmacionPago cp;
+	
+	
+
+	public ControladorPago(ConfirmacionPago cp) {
+		this.cp = cp;
+	}
+
+
+
+	@Override
+	public void actionPerformed(ActionEvent e) {
+		
+		
+		if(e.getSource().equals(cp.getBtnAceptar())) {
+			
+			cp.aceptarCompra();
+		}else if (e.getSource().equals(cp.getBtnCancelar())) {
+			
+		}
+
+	}
+
+}

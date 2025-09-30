@@ -1,0 +1,12 @@
+1759127989456	Rename local variable 'btnNewButton_14'
+1759128013116	Rename local variable 'btnNewButton_14'
+1759128299183	Extract method 'compCalculadora'
+1759128317521	Extract method 'configurarFrame'
+1759130001911	Delete element
+1759130432996	Delete element
+1759130737225	Rename local variable 'lblNewLabel_1'
+1759130766636	Rename local variable 'btnNewButton'
+1759130789923	Rename field 'textField'
+1759130806970	Rename field 'textField_1'
+1759130878428	Extract method 'initComponents'
+1759131173930	Rename type 'VPDtos'

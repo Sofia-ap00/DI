@@ -1,0 +1,7 @@
+package Ejercicio4;
+
+import javax.swing.JFrame;
+
+public class VPDtos extends JFrame {
+
+}

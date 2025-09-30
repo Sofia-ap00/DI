@@ -1,0 +1,7 @@
+package Ejercicio2;
+
+import javax.swing.JFrame;
+
+public class VCalculadora extends JFrame {
+
+}

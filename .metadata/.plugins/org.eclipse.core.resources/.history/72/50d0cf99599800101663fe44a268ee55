@@ -1,0 +1,53 @@
+package Ejercicio1;
+
+import java.awt.Dimension;
+import java.awt.Toolkit;
+
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import javax.swing.JRadioButton;
+import javax.swing.JButton;
+import javax.swing.ButtonGroup;
+
+public class VRealizarCompra extends JFrame {
+	private final ButtonGroup btgMetodoPago = new ButtonGroup();
+	
+	
+	public VRealizarCompra() {
+		super("Realizar Pago");
+		
+		getContentPane().setLayout(null);
+		
+		JLabel lblNewLabel = new JLabel("New label");
+		lblNewLabel.setBounds(22, 32, 46, 14);
+		getContentPane().add(lblNewLabel);
+		
+		JRadioButton rdbtnTransferencia = new JRadioButton("Transferencia");
+		btgMetodoPago.add(rdbtnTransferencia);
+		rdbtnTransferencia.setBounds(307, 70, 109, 23);
+		getContentPane().add(rdbtnTransferencia);
+		
+		JRadioButton rdbtnTarjeta = new JRadioButton("Tarjeta crédito/ débito");
+		btgMetodoPago.add(rdbtnTarjeta);
+		rdbtnTarjeta.setBounds(140, 70, 138, 23);
+		getContentPane().add(rdbtnTarjeta);
+		
+		JRadioButton rdbtnPaypal = new JRadioButton("Paypal");
+		btgMetodoPago.add(rdbtnPaypal);
+		rdbtnPaypal.setBounds(29, 70, 109, 23);
+		getContentPane().add(rdbtnPaypal);
+		
+		JButton btnPagar = new JButton("Pagar");
+		btnPagar.setBounds(174, 182, 89, 23);
+		getContentPane().add(btnPagar);
+
+		setDefaultCloseOperation(EXIT_ON_CLOSE);
+		setSize(ConfirmacionPago.ANCHO, ConfirmacionPago.ALTO);
+		
+		Dimension pantalla = Toolkit.getDefaultToolkit().getScreenSize();               
+		setLocation((pantalla.width - this.getSize().width) / 2,  (pantalla.height - this.getSize().height) / 2); 
+
+		
+		
+	}
+}
